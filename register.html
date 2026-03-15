@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<head>
+    <title>Registration </title>
+    <link rel="icon" href="newlogo.jpeg" sizes="32x32" />
+    <style>
+        body { 
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgba(6, 5, 12, 0);
+    background-attachment: fixed;
+    background-position: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    
+
+}
+h1{
+    color: black;
+    text-align: center;
+    font-size: 50px;
+  }
+
+.box{
+    width: 500px;
+    padding: 50px;
+    height: 1000px;
+    position: absolute;
+    top: 40%;
+    left: 37%;
+    transform: translate(-20%,-20%);
+    background-color:rgb(15, 17, 15);
+    text-align: center;
+    transition: 0.25s;
+    
+
+}
+
+.box h1{ 
+    color: rgb(32, 232, 25);
+    font-weight: 500;
+    text-transform: uppercase;
+
+}
+.box input[ type="text"], .box input[ type="password"], .box input[ type="email"], .box input[ type="contact"], .box input[ type="username"]  {
+    border: 0px;
+    background: none;
+    display: block;
+    margin: 20px auto;
+    text-align: center;
+    border: 2px solid #34495e;
+    padding: 14px 10px;
+    width: 200px;
+    color:#34495e;
+    
+}
+.box input[ type="text"]:focus, .box input[ type="password"] :focus {
+    width: 280px;
+    border-color: #60db34;
+}
+.box input[type = "submit"]{
+    border: 0;
+    background: none;
+    display: block;
+    margin: 20px auto;
+    text-align: center;
+    border: 2px solid #3498db;
+    padding: 14px 40px;
+    width: 200px;
+    outline: none;
+    color: rgb(9, 9, 9);
+    border-radius: 24px;
+    cursor: pointer;
+}
+.box input[type = "submit"] :hover{
+    background: #000000;}
+    </style>
+</head>
+<body>
+    <h1></h1> 
+    <form action="" class="box" method="POST">
+            <h1 style="color: rgb(173, 255, 47); font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;"><u>Registration of FastMEDI</u></h1>
+           
+            <label><b  style="color: greenyellow; font-family: Verdana, Geneva, Tahoma, sans-serif;">Full Name       </b></label><input type="text" name="Full Name" placeholder="Full Name"/>
+            <label><b  style="color: greenyellow; font-family: Verdana, Geneva, Tahoma, sans-serif;" >Email or Phone        </b></label><input type="text" name="Email or Phone " placeholder="Email or Phone"/> 
+            <label><b  style="color: greenyellow; font-family: Verdana, Geneva, Tahoma, sans-serif;" >Date of Birth   </b></label><input type="text" name="Date of Birth  " placeholder="Date of Birth"/>
+            <label><b  style="color: greenyellow; font-family: Verdana, Geneva, Tahoma, sans-serif;">Create password</b></label><input type="text" name="Create password" placeholder="Create password"/>
+            <label><b  style="color: greenyellow; font-family: Verdana, Geneva, Tahoma, sans-serif;">Confirm password</b></label><input type="text" name="Confirm password" placeholder="Confirm password"/> 
+
+            <br/>
+            <br/>
+            <button class="btn"><a href="login form.html"> Complete Registration</a> </button>
+    
+        
+    
+        </form>
+</body>

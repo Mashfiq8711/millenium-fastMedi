@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<head>
+    <title>Online Appointment </title>
+    <link rel="icon" href="newlogo.jpeg" sizes="32x32" />
+    <style>
+        body { 
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: black;
+    background-attachment: fixed;
+    background-position: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    
+
+}
+h1{
+    color: black;
+    text-align: center;
+    font-size: 50px;
+  }
+.box{
+    width: 500px;
+    padding: 50px;
+    height: 900px;
+    position: absolute;
+    top: 50%;
+    left: 40%;
+    transform: translate(-30%,-30%);
+    background-color:aliceblue;
+    text-align: center;
+    transition: 0.25s;
+    
+
+}
+
+.box h1{ 
+    color: aliceblue;
+    font-weight: 500;
+    text-transform: uppercase;
+
+}
+.box input[ type="text"], .box input[ type="password"], .box input[ type="email"], .box input[ type="contact"], .box input[ type="username"]  {
+    border: 0px;
+    background: none;
+    display: block;
+    margin: 20px auto;
+    text-align: center;
+    border: 2px solid #34495e;
+    padding: 14px 10px;
+    width: 200px;
+    color:#34495e;
+    
+}
+.box input[ type="text"]:focus, .box input[ type="password"] :focus {
+    width: 280px;
+    border-color: #3498db;
+}
+.box input[type = "submit"]{
+    border: 0;
+    background: none;
+    display: block;
+    margin: 20px auto;
+    text-align: center;
+    border: 2px solid #3498db;
+    padding: 14px 40px;
+    width: 200px;
+    outline: none;
+    color: white;
+    border-radius: 24px;
+    cursor: pointer;
+}
+.box input[type = "submit"] :hover{
+    background: #3498db;}
+    </style>
+</head>
+<body>
+    <h1></h1> 
+    <form action="" class="box" method="POST">
+            <h1 style="color: rgba(21, 41, 99, 0.767);" ><b>FastMEDI</b><u> Online Video Call</u></h1>
+           
+            <label><b>Hospital Name       :</b></label><input type="text" name="HospitalName" placeholder="Hospital Name"/>
+            <label><b>Department Name        :</b></label><input type="text" name="DepartmentName " placeholder="Department Name"/> 
+            <label><b>Doctor's Name    :</b></label><input type="text" name="Doctor'sName " placeholder="Doctor's Name"/>
+            <label><b>Time of Video Call      :</b></label><input type="text" name="Time" placeholder="Enter Time"/>
+            <label><b>Patient's Name         :</b></label><input type="text" name="Patient'sName" placeholder="Patient's Name"/> 
+            <label><b>Email     :</b></label><input type="email" name="Email" placeholder="Email address"/>
+            <label><b>Contact :</b></label><input type="contact" name="Contact" placeholder="Contact Number"/>
+            <br/>
+            <br/>
+            <button class="btn"><a href="SubmitPage.html"> Confirm</a></button>
+    
+        
+    
+        </form>
+</body>

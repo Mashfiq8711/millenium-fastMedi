@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<head>
+    <title>Telemedicine Service</title>
+    <link rel="icon" href="newlogo.jpeg" sizes="32x32" />
+    <style>
+        body { 
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: black;
+    background-attachment: fixed;
+    background-position: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+h1{
+    color: black;
+    text-align: center;
+    font-size: 50px;
+}
+.box{
+    width: 500px;
+    padding: 50px;
+    height: 400px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    background-color:aliceblue;
+    text-align: center;
+    transition: 0.25s;
+    
+
+}
+
+.box h1{ 
+    color: aliceblue;
+    font-weight: 500;
+    text-transform: uppercase;
+
+}
+.box input[ type="text"], .box input[ type="password"]{
+    border: 0;
+    background: none;
+    display: block;
+    margin: 20px auto;
+    text-align: center;
+    border: 2px solid #34495e;
+    padding: 14px 10px;
+    width: 200px;
+    color:#34495e;
+    
+}
+.box input[ type="text"]:focus, .box input[ type="password"] :focus {
+    width: 280px;
+    border-color: #3498db;
+}
+.box input[type = "submit"]{
+    border: 0;
+    background: none;
+    display: block;
+    margin: 20px auto;
+    text-align: center;
+    border: 2px solid #3498db;
+    padding: 14px 40px;
+    width: 200px;
+    outline: none;
+    color: white;
+    border-radius: 24px;
+    cursor: pointer;
+}
+.box input[type = "submit"] :hover{
+    background: #3498db;
+
+}
+
+    </style>
+</head>
+<body>
+    <div>
+        <h1 style="background-color: yellowgreen;">FastMEDI</h1>
+    </div>
+    <form action="" class="box" method="POST">
+        <h1 style="color: rgba(21, 41, 99, 0.767);"><u>Telemedicine</u></h1>
+       
+        <label>Enter Problem:</label><input type="text" name="problem" placeholder="Enter Problem"/> 
+        <label>Describe your problem:</label><input type="text" name="description" placeholder="Description of your problem"/>
+        <br>
+        <button class="button1"> <a href="SubmitPage.html"> Request For Prescription</a></button>
+
+    
+
+    </form>
+</body>

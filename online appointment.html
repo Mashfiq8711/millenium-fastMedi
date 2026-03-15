@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<head>
+    <title>Online Appointment </title>
+    <link rel="icon" href="newlogo.jpeg" sizes="32x32" />
+    <style>
+        body { 
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(107, 216, 17);
+    background:url(U.png);
+    background-attachment: fixed;
+    background-position: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    
+
+}
+h1{
+    color: black;
+    text-align: center;
+    font-size: 50px;
+  }
+
+.box{
+    width: 500px;
+    padding: 50px;
+    height: 1000px;
+    position: absolute;
+    top: 40%;
+    left: 37%;
+    transform: translate(-20%,-20%);
+    background-color:rgb(15, 17, 15);
+    text-align: center;
+    transition: 0.25s;
+    
+
+}
+
+.box h1{ 
+    color: rgb(32, 232, 25);
+    font-weight: 500;
+    text-transform: uppercase;
+
+}
+.box input[ type="text"], .box input[ type="password"], .box input[ type="email"], .box input[ type="contact"], .box input[ type="username"]  {
+    border: 0px;
+    background: none;
+    display: block;
+    margin: 20px auto;
+    text-align: center;
+    border: 2px solid #34495e;
+    padding: 14px 10px;
+    width: 200px;
+    color:#34495e;
+    
+}
+.box input[ type="text"]:focus, .box input[ type="password"] :focus {
+    width: 280px;
+    border-color: #60db34;
+}
+.box input[type = "submit"]{
+    border: 0;
+    background: none;
+    display: block;
+    margin: 20px auto;
+    text-align: center;
+    border: 2px solid #3498db;
+    padding: 14px 40px;
+    width: 200px;
+    outline: none;
+    color: rgb(9, 9, 9);
+    border-radius: 24px;
+    cursor: pointer;
+}
+.box input[type = "submit"] :hover{
+    background: #000000;}
+    </style>
+</head>
+<body>
+    <h1></h1> 
+    <form action="" class="box" method="POST">
+            <h1 style="color: rgb(173, 255, 47); font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;"><u>Online Appointment</u></h1>
+           
+            <label><b  style="color: greenyellow; font-family: Verdana, Geneva, Tahoma, sans-serif;">Hospital Name       </b></label><input type="text" name="HospitalName" placeholder="Hospital Name"/>
+            <label><b  style="color: greenyellow; font-family: Verdana, Geneva, Tahoma, sans-serif;" >Department Name        </b></label><input type="text" name="DepartmentName " placeholder="Department Name"/> 
+            <label><b  style="color: greenyellow; font-family: Verdana, Geneva, Tahoma, sans-serif;" >Doctor's Name    </b></label><input type="text" name="Doctor'sName " placeholder="Doctor's Name"/>
+            <label><b  style="color: greenyellow; font-family: Verdana, Geneva, Tahoma, sans-serif;">Time of Appointment         :</b></label><input type="text" name="Time" placeholder="Enter Time"/>
+            <label><b  style="color: greenyellow; font-family: Verdana, Geneva, Tahoma, sans-serif;">Patient's Name         ina</b></label><input type="text" name="Patient'sName" placeholder="Patient's Name"/> 
+            <label><b  style="color: greenyellow; font-family: Verdana, Geneva, Tahoma, sans-serif;">Email     </b></label><input type="email" name="Email" placeholder="Email address"/>
+            <label><b  style="color: greenyellow; font-family: Verdana, Geneva, Tahoma, sans-serif;">Contact </b></label><input type="contact" name="Contact" placeholder="Contact Number"/>
+            <br/>
+            <br/>
+            <input type="button" name="ConfirmAppointment" value="Confirm"/>
+    
+        
+    
+        </form>
+</body>
